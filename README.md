@@ -162,12 +162,38 @@ Musify/
 - Cloudinary account
 - Gmail app password (for Nodemailer)
 
+You can run the full stack with Docker Compose (Docker Desktop or Docker Engine with
+the Compose plugin required):
+
+```bash
+docker compose up --build
+```
+
+Open `http://localhost:3000`; the API health endpoint is at
+`http://localhost:5000/`. Compose starts MongoDB and waits for it to be healthy
+before starting the API. Its default JWT secrets are for local development only.
+For local customization, copy `.env.example` to `.env` in the repository root.
+Use strong secrets and a production-ready configuration before deploying.
+Cloudinary credentials are needed for uploads, and SMTP credentials are needed
+for verification and password-reset emails.
+
+### Run without Docker
+
+Install and start MongoDB locally, then copy the example env files:
+
+```powershell
+Copy-Item Music-backend\server\.env.example Music-backend\server\.env
+Copy-Item Music-frontend\.env.example Music-frontend\.env
+```
+
+Replace both JWT secrets in `Music-backend\server\.env` with long random values.
+Cloudinary and SMTP values can remain empty unless you need those integrations.
+
 ### Backend
 
 ```bash
 cd Music-backend
 npm install
-# configure server/.env (see below)
 npm start
 ```
 
