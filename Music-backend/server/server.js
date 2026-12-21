@@ -1,11 +1,12 @@
 const express = require('express');
 const dotenv = require('dotenv');
+const path = require('path');
 const cors = require('cors');
 const morgan = require('morgan');
 const connectDB = require('./config/db');
 const { globalLimiter } = require('./middleware/rateLimiter');
 
-dotenv.config({ path: './server/.env' });
+dotenv.config({ path: path.join(__dirname, '.env') });
 
 connectDB();
 

@@ -3,7 +3,7 @@ import { setCredentials, logout } from '../features/auth/authSlice';
 import { getRefreshToken, setRefreshToken, removeRefreshToken } from '../utils/tokenStorage';
 
 const baseQuery = fetchBaseQuery({
-  baseUrl: import.meta.env.VITE_API_URL,
+  baseUrl: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
   prepareHeaders: (headers, { getState }) => {
     const token = getState().auth.accessToken;
     if (token) {
