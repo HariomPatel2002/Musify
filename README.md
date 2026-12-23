@@ -1,203 +1,124 @@
 <div align="center">
 
-# 🎵 Musify
+# Musify
 
-### A full-stack music streaming platform inspired by Spotify
+### Full-stack music streaming platform
 
-Built with the **MERN stack** — stream music, upload tracks, build playlists, and discover new artists.
+Stream tracks, discover artists, organize your library, and manage music collections with a Spotify-inspired MERN application.
 
-<br/>
+[![Node.js](https://img.shields.io/badge/Node.js-22-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Express](https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-![Node.js](https://img.shields.io/badge/Node.js-v24-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+<br>
 
-<br/>
-
-<img width="700" alt="Musify dashboard view 1" src="https://github.com/user-attachments/assets/9d8373ab-6eb9-41b9-bb60-f0f20ff4d04f" />
-
-<br/><br/>
-
-<img width="700" alt="Musify dashboard view 2" src="https://github.com/user-attachments/assets/aa91a808-b88a-4b5b-af81-dc20f7e85827" />
+<img src="https://github.com/user-attachments/assets/9d8373ab-6eb9-41b9-bb60-f0f20ff4d04f" alt="Musify dashboard preview" width="700">
 
 </div>
 
----
+## Table of Contents
 
-## ✨ Features
+- [Highlights](#highlights)
+- [Screenshots](#screenshots)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Environment Variables](#environment-variables)
+- [Project Structure](#project-structure)
+- [API Overview](#api-overview)
+- [Development Scripts](#development-scripts)
+- [Docker](#docker)
+- [Contributing](#contributing)
 
-### 🔐 Auth & Roles
-- JWT-based login with access + refresh tokens
-- Email verification & password reset via Nodemailer
-- Role-based access control — **user**, **artist**, **admin**
+## Highlights
 
-### 🎧 Music & Streaming
-- Upload songs with audio + cover image (stored on Cloudinary)
-- Byte-range audio streaming for seamless playback
-- Album and playlist management
-- Like/unlike songs, follow/unfollow artists
-- Real-time play count tracking
+- **Authentication:** JWT access and refresh tokens, email verification, password recovery, and role-based access for users, artists, and admins.
+- **Music library:** Upload songs and albums, add custom cover images, create playlists, like tracks, and follow artists.
+- **Continuous playback:** Global player with queue, shuffle, repeat, seeking, volume, lyrics, equalizer presets, and sleep timer.
+- **Discovery:** Search and genre filters, trending charts, new releases, top-liked songs, iTunes previews, and a followed-artist feed.
+- **Social features:** Song comments, notifications, listening history, artist following, and share options.
+- **Admin tools:** Manage users and songs and review platform statistics.
+- **Modern interface:** Responsive Spotify-inspired layout with dark and light themes, loading states, and keyboard-friendly navigation.
 
-### 🔍 Search & Discovery
-- Search by song title, artist, or genre
-- Genre filter chips
-- iTunes Store integration (30-second previews)
-- Trending charts, top liked, and new releases
-- Activity feed from followed artists
+## Screenshots
 
-### 🎛️ Player
-- Global bottom player bar — play, pause, next, previous
-- Queue management with drag-to-reorder
-- Shuffle & repeat modes
-- Seek bar, volume control
-- 10-band equalizer with presets
-- Sleep timer (5–60 minutes)
-- Lyrics display panel
+<div align="center">
 
-### 📚 Library
-- Personal playlists with custom cover images
-- Liked songs collection
-- Listening history with clear option
-- Add songs to playlists from any song card
+<img src="https://github.com/user-attachments/assets/9d8373ab-6eb9-41b9-bb60-f0f20ff4d04f" alt="Musify dashboard view" width="700">
 
-### 💬 Social
-- Comment on songs
-- Like songs, follow artists
-- Real-time notifications (likes, comments, follows)
-- Share songs via link, WhatsApp, or Twitter
+<br><br>
 
-### 🛠️ Admin Dashboard
-- User management — change roles, delete accounts
-- Song management — remove any track
-- Platform stats — users, songs, albums, total plays
+<img src="https://github.com/user-attachments/assets/aa91a808-b88a-4b5b-af81-dc20f7e85827" alt="Musify player and library view" width="700">
 
-### 🎨 UI / UX
-- Dark / light theme toggle
-- Spotify-inspired responsive layout with sidebar
-- Skeleton loading states
-- Smooth transitions and hover effects
-- Back / forward navigation arrows
+</div>
 
----
+## Tech Stack
 
-## 🛠 Tech Stack
-
-| Layer | Technology |
+| Area | Technologies |
 |---|---|
-| **Runtime** | Node.js + Express 5 |
-| **Database** | MongoDB Atlas + Mongoose 9 |
-| **Auth** | JWT (access + refresh) + bcryptjs |
-| **File Storage** | Cloudinary (audio + images) |
-| **Validation** | JOI |
-| **Rate Limiting** | express-rate-limit |
-| **Email** | Nodemailer |
-| **Frontend** | React 18 + Vite |
-| **Routing** | React Router v6 |
-| **Styling** | Tailwind CSS v4 |
-| **State** | Redux Toolkit + RTK Query |
-| **Audio** | Howler.js |
-| **Forms** | React Hook Form + Zod |
-| **Icons** | Lucide React |
+| Frontend | React 19, Vite 8, React Router 7, Tailwind CSS 4 |
+| State and data | Redux Toolkit, RTK Query |
+| Forms and validation | React Hook Form, Zod |
+| Audio and interaction | Howler.js, dnd-kit, Lucide React |
+| Backend | Node.js, Express 5, JWT, bcryptjs |
+| Database | MongoDB, Mongoose 9 |
+| Storage and integrations | Cloudinary, Nodemailer, iTunes Search API |
+| Validation and security | JOI, express-rate-limit, CORS |
+| Deployment | Docker, Docker Compose, Nginx |
 
----
-
-## 📁 Project Structure
-
-```
-Musify/
-│
-├── Music-backend/
-│   └── server/
-│       ├── config/             # db.js, cloudinary.js
-│       ├── middleware/         # auth, upload, validate, rateLimiter
-│       ├── models/             # User, Song, Album, Playlist, Comment,
-│       │                       # Notification, History, RefreshToken
-│       ├── controllers/        # auth, song, album, playlist, user,
-│       │                       # comment, notification, admin, history,
-│       │                       # charts, external
-│       ├── routes/             # all route files
-│       ├── validations/        # JOI schemas per resource
-│       ├── utils/              # asyncHandler.js, sendEmail.js
-│       ├── .env
-│       └── server.js
-│
-└── Music-frontend/
-    └── src/
-        ├── app/                # Redux store
-        ├── api/                # RTK Query API slices
-        ├── features/           # authSlice, playerSlice
-        ├── context/            # ThemeContext
-        ├── components/
-        │   ├── layout/         # Layout, Sidebar, Navbar
-        │   ├── player/         # Player, Controls, ProgressBar,
-        │   │                   # Volume, Queue, SleepTimer, Equalizer
-        │   ├── lyrics/         # LyricsPanel
-        │   ├── cards/          # SongCard, AlbumCard, PlaylistCard
-        │   ├── comments/       # CommentSection
-        │   ├── ui/             # Button, Input, Modal, Spinner,
-        │   │                   # CreatePlaylist, AddToPlaylist, Share
-        │   └── guards/         # PrivateRoute, ArtistRoute, AdminRoute
-        ├── pages/              # Home, Search, Library, Album, Playlist,
-        │                       # Artist, Upload, Login, Register,
-        │                       # ForgotPassword, ResetPassword,
-        │                       # VerifyEmail, Feed, Charts, Admin/*
-        ├── hooks/              # usePlayer.js, useAuthRecovery.js
-        ├── utils/              # formatTime.js, tokenStorage.js
-        ├── App.jsx
-        ├── main.jsx
-        └── index.css
-```
-
----
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- Node.js v18+
-- MongoDB Atlas account (or local MongoDB)
-- Cloudinary account
-- Gmail app password (for Nodemailer)
+- Node.js 22 or later
+- npm
+- MongoDB local instance or MongoDB Atlas
+- Cloudinary account for audio and image uploads
+- SMTP credentials for verification and password-reset emails
 
-You can run the full stack with Docker Compose (Docker Desktop or Docker Engine with
-the Compose plugin required):
+### Option 1: Docker Compose
+
+From the repository root:
 
 ```bash
+cp .env.example .env
 docker compose up --build
 ```
 
-Open `http://localhost:3000`; the API health endpoint is at
-`http://localhost:5000/`. Compose starts MongoDB and waits for it to be healthy
-before starting the API. Its default JWT secrets are for local development only.
-For local customization, copy `.env.example` to `.env` in the repository root.
-Use strong secrets and a production-ready configuration before deploying.
-Cloudinary credentials are needed for uploads, and SMTP credentials are needed
-for verification and password-reset emails.
+Open:
 
-### Run without Docker
+- Frontend: http://localhost:3000
+- Backend: http://localhost:5000
+- API health check: http://localhost:5000/
 
-Install and start MongoDB locally, then copy the example env files:
+Docker Compose starts MongoDB, the Express API, and the Nginx-hosted frontend. MongoDB data is stored in the `mongo-data` volume.
 
-```powershell
-Copy-Item Music-backend\server\.env.example Music-backend\server\.env
-Copy-Item Music-frontend\.env.example Music-frontend\.env
+> The default JWT secrets in `docker-compose.yml` are for local development only. Set strong, unique secrets in `.env` before deploying.
+
+### Option 2: Run locally
+
+Create both environment files:
+
+```bash
+# macOS/Linux
+cp Music-backend/server/.env.example Music-backend/server/.env
+cp Music-frontend/.env.example Music-frontend/.env
+
+# Windows PowerShell
+Copy-Item Music-backend/server/.env.example Music-backend/server/.env
+Copy-Item Music-frontend/.env.example Music-frontend/.env
 ```
 
-Replace both JWT secrets in `Music-backend\server\.env` with long random values.
-Cloudinary and SMTP values can remain empty unless you need those integrations.
-
-### Backend
+Start MongoDB locally, replace the example JWT secrets, then run the backend:
 
 ```bash
 cd Music-backend
 npm install
-npm start
+npm run dev
 ```
 
-### Frontend
+In a second terminal, start the frontend:
 
 ```bash
 cd Music-frontend
@@ -205,130 +126,165 @@ npm install
 npm run dev
 ```
 
----
+The Vite frontend uses `http://localhost:5000/api` by default.
 
-## ⚙️ Environment Variables
+## Environment Variables
 
-### Backend — `server/.env`
+### Backend: `Music-backend/server/.env`
+
+| Variable | Required | Description |
+|---|---|---|
+| `PORT` | Yes | Backend port; defaults to `5000` |
+| `NODE_ENV` | Yes | Usually `development` or `production` |
+| `MONGO_URI` | Yes | MongoDB connection string |
+| `JWT_SECRET` | Yes | Secret for access tokens |
+| `JWT_REFRESH_SECRET` | Yes | Secret for refresh tokens |
+| `JWT_EXPIRES_IN` | No | Access-token lifetime, for example `15m` |
+| `JWT_REFRESH_EXPIRES_IN` | No | Refresh-token lifetime, for example `30d` |
+| `CLOUDINARY_CLOUD_NAME` | For uploads | Cloudinary cloud name |
+| `CLOUDINARY_API_KEY` | For uploads | Cloudinary API key |
+| `CLOUDINARY_API_SECRET` | For uploads | Cloudinary API secret |
+| `EMAIL_HOST` | For email | SMTP host |
+| `EMAIL_PORT` | For email | SMTP port, commonly `587` |
+| `EMAIL_USER` | For email | SMTP username |
+| `EMAIL_PASS` | For email | SMTP password or app password |
+| `EMAIL_FROM` | For email | Sender name and address |
+
+Example:
 
 ```env
 PORT=5000
 NODE_ENV=development
+MONGO_URI=mongodb://127.0.0.1:27017/Music
 
-# MongoDB
-MONGO_URI=mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/Music?retryWrites=true&w=majority
-
-# JWT
-JWT_SECRET=your_jwt_secret
+JWT_SECRET=replace-with-a-long-random-secret
 JWT_EXPIRES_IN=15m
-JWT_REFRESH_SECRET=your_refresh_secret
+JWT_REFRESH_SECRET=replace-with-another-long-random-secret
 JWT_REFRESH_EXPIRES_IN=30d
 
-# Cloudinary
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
 
-# Email
 EMAIL_HOST=smtp.gmail.com
 EMAIL_PORT=587
-EMAIL_USER=your_gmail@gmail.com
-EMAIL_PASS=your_app_password
-EMAIL_FROM=Musify <your_gmail@gmail.com>
+EMAIL_USER=
+EMAIL_PASS=
+EMAIL_FROM=Musify <noreply@example.com>
 ```
 
-### Frontend — `.env`
+### Frontend: `Music-frontend/.env`
 
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
----
+## Project Structure
 
-## 🐳 Docker Setup
-
-### Dockerfile (backend)
-
-```dockerfile
-FROM node:24-alpine
-
-WORKDIR /app
-
-COPY package*.json ./
-RUN npm install
-COPY . .
-
-EXPOSE 5000
-CMD ["npm", "start"]
+```text
+Musify/
+├── docker-compose.yml
+├── .env.example
+├── Music-backend/
+│   └── server/
+│       ├── config/          # Database and Cloudinary configuration
+│       ├── controllers/     # Request and business logic
+│       ├── middleware/      # Authentication, uploads, validation, limiting
+│       ├── models/          # Mongoose models
+│       ├── routes/          # Express route definitions
+│       ├── validations/     # JOI schemas
+│       ├── utils/           # Shared helpers and email delivery
+│       ├── .env.example
+│       └── server.js
+└── Music-frontend/
+    ├── src/
+    │   ├── api/             # RTK Query API slices
+    │   ├── app/             # Redux store
+    │   ├── components/      # Layout, player, cards, forms, and UI
+    │   ├── context/         # Theme provider
+    │   ├── features/        # Auth and player state
+    │   ├── hooks/           # Reusable React hooks
+    │   ├── pages/           # Route-level pages
+    │   └── utils/           # Formatting and token helpers
+    ├── .env.example
+    └── package.json
 ```
 
-### `.dockerignore`
+## API Overview
 
+The Express API is mounted under `/api`:
+
+| Resource | Base route | Purpose |
+|---|---|---|
+| Authentication | `/api/auth` | Register, login, refresh, verify, and recover passwords |
+| Songs | `/api/songs` | Browse, stream, upload, like, and manage tracks |
+| Albums | `/api/albums` | Album creation and retrieval |
+| Playlists | `/api/playlists` | Playlist CRUD and song management |
+| Users | `/api/users` | Profiles, following, and user activity |
+| Comments | `/api/comments` | Song comments and comment reactions |
+| Notifications | `/api/notifications` | User notification feeds |
+| History | `/api/history` | Listening history |
+| Charts | `/api/charts` | Trending and ranking data |
+| Admin | `/api/admin` | User, song, and platform administration |
+| External | `/api/external` | iTunes preview integration |
+
+The server health endpoint is:
+
+```http
+GET /
 ```
-node_modules
-.env
-.git
-*.log
+
+## Development Scripts
+
+### Backend
+
+```bash
+npm run dev    # Start with Node watch mode
+npm start      # Start normally
 ```
 
-### `docker-compose.yml`
+### Frontend
 
-```yaml
-services:
-  backend:
-    build: .
-    container_name: musify-backend
-    env_file:
-      - .env
-    ports:
-      - "5000:5000"
-    restart: unless-stopped
+```bash
+npm run dev    # Start Vite development server
+npm run build  # Create a production build
+npm run preview
+npm run lint
 ```
 
-> MongoDB runs on Atlas — no local mongo container needed.
+## Docker
 
----
+Build and start all services:
 
-## 🗺️ API Overview
+```bash
+docker compose up --build
+```
 
-The backend exposes **28 REST endpoints** across these resource groups:
+Stop the services:
 
-| Group | Base Route |
-|---|---|
-| Auth | `/api/auth` |
-| Songs | `/api/songs` |
-| Albums | `/api/albums` |
-| Playlists | `/api/playlists` |
-| Users | `/api/users` |
-| Comments | `/api/comments` |
-| Notifications | `/api/notifications` |
-| History | `/api/history` |
-| Charts | `/api/charts` |
-| Admin | `/api/admin` |
-| External (iTunes) | `/api/external` |
+```bash
+docker compose down
+```
 
----
+Remove the MongoDB volume and its persisted data:
 
-## 🏗️ Build Order
+```bash
+docker compose down -v
+```
 
-1. Backend API (28 endpoints) with JWT auth and Cloudinary uploads
-2. JOI validation, rate limiting, email (password reset + verification)
-3. Comments, notifications, activity feed, admin dashboard
-4. Song streaming (byte-range), iTunes integration, charts
-5. Frontend with Vite + React + Tailwind + Redux Toolkit
-6. Dark / light theme, Spotify-like UI
-7. Audio player — Howler.js, queue, equalizer, sleep timer
-8. Search with genre filter, library with liked songs + history
-9. Share modal, download, collaborative playlist structure
+## Contributing
 
----
+Contributions are welcome.
 
-## 📄 License
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Make your changes and run the available lint/build checks.
+4. Commit with a clear message and open a pull request.
 
-This project is open source and available under the [MIT License](LICENSE).
-
----
+Please do not commit `.env` files or credentials. Use the provided `.env.example` files for configuration templates.
 
 <div align="center">
-  Made with ❤️ — Musify
+
+Built with music, MongoDB, and React.
+
 </div>
